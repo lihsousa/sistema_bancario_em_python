@@ -3,7 +3,7 @@
 
 📌Este projeto foi desenvolvido como parte do bootcamp Python Developer da DIO.
 
-O objetivo é praticar lógica de programação criando um sistema bancário simples no terminal.
+O objetivo é praticar lógica de programação, criando um sistema bancário simples no terminal.
 
 
 
