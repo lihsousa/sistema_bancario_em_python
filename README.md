@@ -1,14 +1,14 @@
-# 💰 Sistema Bancário em Python
+# 💰 Sistema Bancário em Python - POO
 
-📌 Este projeto foi desenvolvido como parte do bootcamp **Python Developer da DIO**.
+📌 Projeto desenvolvido durante o **Bootcamp Python Developer da DIO**.
 
-O objetivo é praticar lógica de programação, estruturas de dados e modularização utilizando Python, através da criação de um sistema bancário executado no terminal.
+Este desafio representa a evolução do sistema bancário criado anteriormente, aplicando conceitos de **Programação Orientada a Objetos (POO)** para modelar clientes, contas e transações de forma mais organizada e reutilizável.
 
 ---
 
 ## 🎯 Objetivo
 
-Desenvolver um sistema bancário capaz de realizar operações financeiras e gerenciar clientes e contas correntes.
+Implementar um sistema bancário utilizando Programação Orientada a Objetos, substituindo estruturas baseadas em dicionários por objetos e seguindo o diagrama UML proposto pela DIO.
 
 ---
 
@@ -16,24 +16,24 @@ Desenvolver um sistema bancário capaz de realizar operações financeiras e ger
 
 ### 💵 Depósito
 
-* Permite adicionar valores positivos ao saldo.
-* Registra a movimentação no extrato.
+* Permite adicionar valores positivos ao saldo da conta.
+* Registra a movimentação no histórico de transações.
 
 ### 💸 Saque
 
-* Limite de 3 saques por execução.
+* Limite de até 3 saques por conta.
 * Valor máximo de R$ 500,00 por saque.
 * Verifica saldo disponível antes da operação.
-* Registra a movimentação no extrato.
+* Registra a movimentação no histórico.
 
 ### 📄 Extrato
 
 * Exibe todas as movimentações realizadas.
 * Mostra o saldo atualizado da conta.
 
-### 👤 Cadastro de Usuários
+### 👤 Cadastro de Clientes
 
-* Permite cadastrar clientes do banco.
+* Cadastro de clientes do tipo Pessoa Física.
 * Armazena:
 
   * Nome completo
@@ -42,17 +42,48 @@ Desenvolver um sistema bancário capaz de realizar operações financeiras e ger
   * Endereço
 * Impede o cadastro de CPFs duplicados.
 
-### 🏦 Criação de Conta Corrente
+### 🏦 Criação de Contas
 
-* Cria contas vinculadas a usuários cadastrados.
+* Criação de contas correntes vinculadas a clientes.
 * Agência fixa: **0001**.
-* Número da conta gerado automaticamente de forma sequencial.
-* Um usuário pode possuir mais de uma conta.
+* Número da conta gerado automaticamente.
+* Um cliente pode possuir mais de uma conta.
 
 ### 📋 Listagem de Contas
 
 * Exibe todas as contas cadastradas.
 * Mostra agência, número da conta e titular.
+
+### 📚 Histórico de Transações
+
+* Armazena depósitos e saques realizados.
+* Permite consulta das movimentações da conta.
+
+---
+
+## 🏗️ Modelagem Orientada a Objetos
+
+O sistema foi desenvolvido utilizando as seguintes classes:
+
+* Cliente
+* PessoaFisica
+* Conta
+* ContaCorrente
+* Historico
+* Transacao
+* Deposito
+* Saque
+
+### Conceitos Aplicados
+
+* Classes e Objetos
+* Herança
+* Encapsulamento
+* Abstração
+* Classes Abstratas (ABC)
+* Polimorfismo
+* Iteradores
+* Decorators
 
 ---
 
@@ -67,7 +98,7 @@ Desenvolver um sistema bancário capaz de realizar operações financeiras e ger
 1. Clone o repositório:
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone URL_DO_SEU_REPOSITORIO
 ```
 
 2. Acesse a pasta do projeto:
@@ -79,26 +110,26 @@ cd sistema-bancario-python
 3. Execute o arquivo:
 
 ```bash
-python sistema_bancario.py
+python sistema_bancario_poo.py
 ```
 
 ---
 
 ## 📚 Aprendizados
 
-Neste projeto pratiquei:
+Durante o desenvolvimento deste projeto foram praticados:
 
-* Funções (`def`)
-* Argumentos posicionais e nomeados
-* Estruturas de repetição (`while`)
-* Estruturas condicionais (`if`, `elif`, `else`)
-* Manipulação de strings
-* Listas
-* Dicionários
-* List Comprehension
-* Tratamento de exceções (`try/except`)
-* Modularização de código
-* Boas práticas de organização de programas
+* Programação Orientada a Objetos (POO)
+* Herança
+* Encapsulamento
+* Abstração
+* Classes Abstratas
+* Métodos e propriedades
+* Estruturas condicionais
+* Estruturas de repetição
+* Manipulação de listas
+* Tratamento de exceções
+* Organização e reutilização de código
 
 ---
 
@@ -107,7 +138,11 @@ Neste projeto pratiquei:
 ```text
 sistema-bancario-python/
 │
-├── sistema_bancario.py
+├── desafio-01/
+├── desafio-02/
+├── desafio-03/
+│   └── sistema_bancario_poo.py
+│
 ├── README.md
 └── .gitignore
 ```
