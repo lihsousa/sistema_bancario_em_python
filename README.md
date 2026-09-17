@@ -98,7 +98,7 @@ O sistema foi desenvolvido utilizando as seguintes classes:
 1. Clone o repositório:
 
 ```bash
-git clone URL_DO_SEU_REPOSITORIO
+git clone https://github.com/lidianofelicio/sistema_bancario_em_python.git
 ```
 
 2. Acesse a pasta do projeto:
