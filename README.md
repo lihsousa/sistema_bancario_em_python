@@ -1,99 +1,46 @@
-# 💰 Sistema Bancário em Python - POO
+# Sistema Bancário em Python
 
-📌 Projeto desenvolvido durante o **Bootcamp Python Developer da DIO**.
+Projeto desenvolvido durante o **Bootcamp Python Developer da DIO**, com foco na prática de conceitos de **Programação Orientada a Objetos (POO)**.
 
-Este desafio representa a evolução do sistema bancário criado anteriormente, aplicando conceitos de **Programação Orientada a Objetos (POO)** para modelar clientes, contas e transações de forma mais organizada e reutilizável.
+## Sobre o projeto
 
----
+O sistema simula operações bancárias básicas em terminal, permitindo:
 
-## 🎯 Objetivo
+- cadastro de clientes;
+- criação de contas;
+- depósitos;
+- saques;
+- consulta de extrato;
+- listagem de contas;
+- registro do histórico de transações;
+- controle de limites de saque e quantidade de transações.
 
-Implementar um sistema bancário utilizando Programação Orientada a Objetos, substituindo estruturas baseadas em dicionários por objetos e seguindo o diagrama UML proposto pela DIO.
+## Conceitos praticados
 
----
+Durante o desenvolvimento, foram utilizados conceitos como:
 
-## ⚙️ Funcionalidades
+- Programação Orientada a Objetos;
+- classes e objetos;
+- herança;
+- encapsulamento;
+- abstração;
+- polimorfismo;
+- propriedades com `@property`;
+- métodos de classe com `@classmethod`;
+- classes abstratas com `ABC` e `@abstractmethod`;
+- iteradores;
+- generators com `yield`;
+- manipulação de datas com `datetime`.
 
-### 💵 Depósito
+## Estrutura do projeto
 
-* Permite adicionar valores positivos ao saldo da conta.
-* Registra a movimentação no histórico de transações.
+```text
+sistema_bancario_em_python/
+├── sistema_bancario.py
+└── README.md
+```
 
-### 💸 Saque
-
-* Limite de até 3 saques por conta.
-* Valor máximo de R$ 500,00 por saque.
-* Verifica saldo disponível antes da operação.
-* Registra a movimentação no histórico.
-
-### 📄 Extrato
-
-* Exibe todas as movimentações realizadas.
-* Mostra o saldo atualizado da conta.
-
-### 👤 Cadastro de Clientes
-
-* Cadastro de clientes do tipo Pessoa Física.
-* Armazena:
-
-  * Nome completo
-  * Data de nascimento
-  * CPF
-  * Endereço
-* Impede o cadastro de CPFs duplicados.
-
-### 🏦 Criação de Contas
-
-* Criação de contas correntes vinculadas a clientes.
-* Agência fixa: **0001**.
-* Número da conta gerado automaticamente.
-* Um cliente pode possuir mais de uma conta.
-
-### 📋 Listagem de Contas
-
-* Exibe todas as contas cadastradas.
-* Mostra agência, número da conta e titular.
-
-### 📚 Histórico de Transações
-
-* Armazena depósitos e saques realizados.
-* Permite consulta das movimentações da conta.
-
----
-
-## 🏗️ Modelagem Orientada a Objetos
-
-O sistema foi desenvolvido utilizando as seguintes classes:
-
-* Cliente
-* PessoaFisica
-* Conta
-* ContaCorrente
-* Historico
-* Transacao
-* Deposito
-* Saque
-
-### Conceitos Aplicados
-
-* Classes e Objetos
-* Herança
-* Encapsulamento
-* Abstração
-* Classes Abstratas (ABC)
-* Polimorfismo
-* Iteradores
-* Decorators
-
----
-
-## 🛠️ Tecnologias Utilizadas
-
-* Python 3
-
----
-
-## 🚀 Como Executar
+## Como executar
 
 1. Clone o repositório:
 
@@ -104,53 +51,47 @@ git clone https://github.com/lidianofelicio/sistema_bancario_em_python.git
 2. Acesse a pasta do projeto:
 
 ```bash
-cd sistema-bancario-python
+cd sistema_bancario_em_python
 ```
 
-3. Execute o arquivo:
+3. Execute o sistema:
 
 ```bash
-python sistema_bancario_poo.py
+python sistema_bancario.py
 ```
 
----
+## Funcionalidades
 
-## 📚 Aprendizados
-
-Durante o desenvolvimento deste projeto foram praticados:
-
-* Programação Orientada a Objetos (POO)
-* Herança
-* Encapsulamento
-* Abstração
-* Classes Abstratas
-* Métodos e propriedades
-* Estruturas condicionais
-* Estruturas de repetição
-* Manipulação de listas
-* Tratamento de exceções
-* Organização e reutilização de código
-
----
-
-## 📂 Estrutura do Projeto
+O menu principal permite executar as seguintes operações:
 
 ```text
-sistema-bancario-python/
-│
-├── desafio-01/
-├── desafio-02/
-├── desafio-03/
-│   └── sistema_bancario_poo.py
-│
-├── README.md
-└── .gitignore
+[d] Depositar
+[s] Sacar
+[e] Extrato
+[nc] Nova conta
+[lc] Listar contas
+[nu] Novo usuário
+[q] Sair
 ```
 
----
+## Regras implementadas
 
-## 👨‍💻 Autor
+Entre as regras de negócio presentes no projeto:
 
-Desenvolvido por **Lidiano Felício** 🚀
+- validação de saldo antes do saque;
+- limite máximo por saque;
+- limite de quantidade de saques;
+- limite de transações por dia;
+- associação de contas a clientes;
+- histórico de transações;
+- consulta de movimentações realizadas.
 
-Projeto desenvolvido durante o Bootcamp Python Developer da DIO.
+## Aprendizados
+
+Esse projeto foi importante para praticar a organização do código em classes e responsabilidades diferentes, além de reforçar conceitos de orientação a objetos em Python.
+
+## Contexto
+
+Projeto desenvolvido como parte do **Bootcamp Python Developer — DIO**.
+
+O objetivo principal deste repositório é registrar o aprendizado e a aplicação prática dos conceitos estudados durante a formação.
